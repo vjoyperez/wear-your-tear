@@ -6,7 +6,11 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="description" content="A student concept: upload a photo of damaged gear, then design the mend.">
 <style>x-dc{visibility:hidden}.note-bar{display:flex;align-items:center;justify-content:center;min-height:40px;box-sizing:border-box;padding:8px 16px;background:#EAF0FD;color:#1B2D52;font:500 14px/1.35 'Schibsted Grotesk',Arial,sans-serif;text-align:center;text-wrap:balance}html[data-embed] .note-bar{display:none}</style>
-<script>if(new URLSearchParams(location.search).has('embed'))document.documentElement.setAttribute('data-embed','')</script>
+<script>if(new URLSearchParams(location.search).has('embed'))document.documentElement.setAttribute('data-embed','');
+/* Embedded in the portfolio, the demo only ever scrolls itself. Browsers let scrollIntoView and # links drag the outer page along too. */
+if(self!==top){const native=Element.prototype.scrollIntoView,calm=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+Element.prototype.scrollIntoView=function(o){if(innerWidth<=780)return native.call(this,o);o=typeof o==='object'&&o?o:{};const r=this.getBoundingClientRect(),c=getComputedStyle(this),t=r.top-(parseFloat(c.scrollMarginTop)||0),b=r.bottom+(parseFloat(c.scrollMarginBottom)||0),n=o.block==='nearest';let d=t;if(n)d=t>=0&&b<=innerHeight||t<0&&b>innerHeight?0:(t<0)===(b-t<=innerHeight)?t:b-innerHeight;if(d)scrollBy({top:d,behavior:o.behavior||'auto'})};
+addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href="#design"]'),g=a&&document.getElementById('design');if(!g)return;e.preventDefault();scrollBy({top:g.getBoundingClientRect().top-(parseFloat(getComputedStyle(g).scrollMarginTop)||0),behavior:calm()?'auto':'smooth'})},true)}</script>
 
 <title>Wear Your Tear | Student concept</title>
 <script src="./support.js"></script>
