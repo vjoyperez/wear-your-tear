@@ -9,8 +9,8 @@ A working demo from a student campaign for Patagonia. Upload a photo of damaged 
 - Three stitches: whip, running and satin
 - Works on desktop and phones, and with a keyboard
 
-Art Director: Victoria Perez
-Copywriter: Bryan Abarca
+Art Director: Victoria Perez / Copywriter: Bryan Abarca
+
 Made at The Academy at Goodby Silverstein & Partners. Built with Claude.
 
 ## Good to know
